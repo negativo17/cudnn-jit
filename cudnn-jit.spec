@@ -5,7 +5,7 @@
 %global         cuda_version 13
 
 Name:           cudnn-jit
-Version:        9.28.1.4
+Version:        9.29.0.40
 Release:        1%{?dist}
 Summary:        NVIDIA CUDA Deep Neural Network library (cuDNN), JIT only
 License:        NVIDIA Software Development Kit
@@ -71,5 +71,8 @@ chmod 644 %{buildroot}%{_includedir}/*
 %{_libdir}/libcudnn_graph.so
 
 %changelog
+* Fri Dec 11 2026 Simone Caronni <negativo17@gmail.com> - 9.29.0.40-1
+- Update to 9.29.0.40.
+
 * Sun Nov 29 2026 Simone Caronni <negativo17@gmail.com> - 9.28.1.4-1
 - First build.
